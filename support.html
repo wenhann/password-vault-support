@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支援 Support — Family Password Vault</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><img src="icon.png" alt=""><div><h1>Family Password Vault</h1><div>全家人的密碼管理</div></div></header>
+<nav><a href="./">首頁 Home</a><a href="support.html">支援 Support</a><a href="privacy.html">隱私權政策 Privacy</a></nav>
+
+<h2>常見問題</h2>
+<p><b>忘記主密碼怎麼辦？</b> 主密碼無法找回。若開啟了 iCloud 同步，可在 App「設定」→「清除此裝置上的所有資料」後重新設定主密碼，資料會從 iCloud 同步回來；也可以用 .pvault 備份還原。</p>
+<p><b>怎麼開啟自動填入？</b> iPhone「設定」→「一般」→「自動填寫與密碼」，打開「Password Vault」。</p>
+<p><b>怎麼和家人共享？</b> 在「對象」頁長按某個對象 →「與家人共享」，用訊息或郵件傳邀請。對方需要安裝 App 並開啟 iCloud 同步。</p>
+<p><b>換新手機時資料怎麼搬？</b> 開啟 iCloud 同步，新手機登入同一個 Apple 帳號並開啟同步即可。也可以在「設定」→「匯出與備份」建立 .pvault 加密備份，在新手機「匯入」。</p>
+<p><b>可以從其他密碼管理工具搬過來嗎？</b> 可以。「設定」→「匯入」支援 Apple 密碼、Chrome、Firefox、1Password、Bitwarden 匯出的 CSV，以及 Bitwarden JSON。</p>
+<p><b>為什麼要匯出加密金鑰？</b> 手機上的資料用只存在這支手機的金鑰加密。在「設定」→「資料」→「加密金鑰」匯出一份 .pvkey 存在安全的地方，萬一金鑰遺失還能救回資料。</p>
+<h2>問題回報與建議</h2>
+<p>請到 <a href="https://github.com/wenhann/password-vault-support/issues">GitHub Issues</a> 留言，寫下 iPhone 機型、iOS 版本和 App 版本（在 App「設定」最下方）。請不要在留言中貼上任何密碼。</p>
+<div class="lang" lang="en">
+<h2>FAQ</h2>
+<p><b>Forgot your master passcode?</b> It cannot be recovered. If iCloud sync is on, use Settings → “Erase All Data on This Device”, set a new passcode, and your data syncs back from iCloud. You can also restore a .pvault backup.</p>
+<p><b>How do I turn on AutoFill?</b> iPhone Settings → General → AutoFill &amp; Passwords, then turn on “Password Vault”.</p>
+<p><b>How do I share with family?</b> On the People tab, long-press a person → Share with Family, and send the invitation by Messages or Mail. The other person needs the app with iCloud sync turned on.</p>
+<p><b>Moving to a new iPhone?</b> Turn on iCloud sync and sign in with the same Apple Account on the new phone. Or create an encrypted .pvault backup in Settings → Export &amp; Backup and import it on the new phone.</p>
+<p><b>Can I import from another password manager?</b> Yes. Settings → Import accepts CSV exported from Apple Passwords, Chrome, Firefox, 1Password and Bitwarden, and Bitwarden JSON.</p>
+<p><b>Why export the encryption key?</b> Data on the phone is encrypted with a key kept only on that phone. Export a .pvkey file in Settings → Data → Encryption Key and keep it somewhere safe, so your data can still be recovered if the key is lost.</p>
+<h2>Feedback and bug reports</h2>
+<p>Please open an issue on <a href="https://github.com/wenhann/password-vault-support/issues">GitHub Issues</a> with your iPhone model, iOS version and app version (bottom of Settings in the app). Never paste a password into an issue.</p>
+</div>
+<footer>© 2026 Wenhann Tsai</footer>
+</body></html>
